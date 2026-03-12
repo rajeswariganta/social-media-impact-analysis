@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>A Data-Driven Analysis of Social Media’s Impact on Humans</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="icon" href="/static/logo.png">
+</head>
+<body>
+
+<!-- ✅ PREMIUM LAYERED BACKGROUND -->
+<div class="bg-system">
+    <div class="bg-gradient"></div>
+    <div class="bg-grid"></div>
+    <div class="bg-glow glow1"></div>
+    <div class="bg-glow glow2"></div>
+</div>
+
+<div class="page fade-in">
+
+    <div class="logo-title">
+        <img src="/static/logo.png">
+        <h1 class="title">A Data-Driven Analysis of Social Media’s Impact on Humans</h1>
+    </div>
+
+    <p class="subtitle">
+        Behavioural • Psychological • Emotional Impact Intelligence
+    </p>
+
+    <!-- ✅ KPI CARDS -->
+    <div class="kpi-grid">
+
+        <div class="kpi-card glass-card">
+            <h3>Total Users in this Platform</h3>
+            <p>{{ total_users }}</p>
+        </div>
+
+        <div class="kpi-card glass-card">
+            <h3>Average Social Media Impact Score</h3>
+            <p>{{ avg_impact }}</p>
+        </div>
+
+        <div class="kpi-card glass-card">
+            <h3>High Social Media Impact Population</h3>
+            <p>{{ high_risk_pct }}%</p>
+        </div>
+
+    </div>
+
+    <div class="trend-box glass-soft">
+        📈 {{ trend }}
+    </div>
+
+    <div class="dashboard-grid">
+
+        <a href="/form" class="dashboard-card glass-card hover-lift">
+            <h2>📝 Data Entry</h2>
+        </a>
+
+        <a href="/visualization" class="dashboard-card glass-card hover-lift">
+            <h2>📊 Visualization Center</h2>
+        </a>
+
+        <a href="/data" class="dashboard-card glass-card hover-lift">
+            <h2>📁 Data Viewer</h2>
+        </a>
+
+        <a href="/intelligence" class="dashboard-card glass-card hover-lift">
+            <h2>🧠 Result Intelligence</h2>
+        </a>
+
+        <a href="/metrics" class="dashboard-card glass-card hover-lift">
+            <h2>📈 Algorithm Performance</h2>
+        </a>
+
+    </div>
+
+    <div class="footer">
+        Academic Research Analytics Platform
+    </div>
+
+</div>
+
+<!-- ✅ AI ASSISTANT -->
+
+<div class="assistant-toggle" onclick="toggleAssistant()">
+    🤖
+</div>
+
+<div class="assistant-window" id="assistantWindow">
+
+    <div class="assistant-header">
+        <span>AI Behaviour Assistant</span>
+        <button onclick="toggleAssistant()">✖</button>
+    </div>
+
+    <div class="assistant-body" id="assistantMessages">
+
+        <div class="bot-msg">
+            Hello! 😊<br><br>
+            I am your Digital Behaviour Assistant.<br>
+            How may I help you today?
+        </div>
+
+        <div class="assistant-actions">
+            <button onclick="quickAsk('platform')">What is this platform?</button>
+            <button onclick="quickAsk('results')">View Results</button>
+            <button onclick="quickAsk('data')">View Dataset</button>
+            <button onclick="quickAsk('charts')">View Visualizations</button>
+            <button onclick="quickAsk('metrics')">Algorithm Performance</button>
+            <button onclick="quickAsk('help')">How to use?</button>
+        </div>
+
+    </div>
+
+    <div class="assistant-input">
+        <input type="text" id="assistantInput" placeholder="Type your query here...">
+        <button onclick="sendAssistantMessage()">Send</button>
+    </div>
+
+</div>
+
+<script>
+// ✅ GLOBAL FUNCTIONS ⭐⭐⭐⭐⭐
+
+window.toggleAssistant = function() {
+
+    let win = document.getElementById("assistantWindow");
+    let box = document.getElementById("assistantMessages");
+
+    if (win.style.display === "block") {
+
+        win.style.display = "none";
+
+        // ✅ RESET CHAT
+        box.innerHTML = `
+            <div class="bot-msg">
+                Namaskar 😊<br><br>
+                I am your Digital Behaviour Assistant.<br>
+                How may I help you today?
+            </div>
+
+            <div class="assistant-actions">
+                <button onclick="quickAsk('platform')">What is this platform?</button>
+                <button onclick="quickAsk('results')">View Results</button>
+                <button onclick="quickAsk('data')">View Dataset</button>
+                <button onclick="quickAsk('charts')">View Visualizations</button>
+                <button onclick="quickAsk('metrics')">Algorithm Performance</button>
+                <button onclick="quickAsk('help')">How to use?</button>
+            </div>
+        `;
+
+    } else {
+
+        win.style.display = "block";
+    }
+};
+
+
+// ✅ QUICK ASK
+window.quickAsk = function(type) {
+
+    const mapping = {
+        platform: "What is this platform?",
+        results: "Show results",
+        data: "Show dataset",
+        charts: "Show charts",
+        metrics: "Show algorithm performance",
+        help: "How to use?"
+    };
+
+    document.getElementById("assistantInput").value = mapping[type];
+    sendAssistantMessage();
+};
+
+
+// ✅ SEND MESSAGE
+window.sendAssistantMessage = function() {
+
+    let input = document.getElementById("assistantInput");
+    let message = input.value;
+
+    if (!message) return;
+
+    let box = document.getElementById("assistantMessages");
+
+    box.innerHTML += `<div class="user-msg">🧑 ${message}</div>`;
+
+    fetch("/chatbot", {
+        method: "POST",
+        headers: {"Content-Type":"application/json"},
+        body: JSON.stringify({message: message})
+    })
+    .then(res => res.json())
+    .then(data => {
+
+        box.innerHTML += `<div class="bot-msg">🤖 ${data.reply}</div>`;
+
+        if (data.redirect) {
+            setTimeout(() => {
+                window.location.href = data.redirect;
+            }, 800);
+        }
+
+        box.scrollTop = box.scrollHeight;
+    })
+    .catch(err => {
+        box.innerHTML += `<div class="bot-msg">⚠ Connection issue</div>`;
+    });
+
+    input.value = "";
+};
+function sendAssistantMessage() {
+
+    let input = document.getElementById("assistantInput");
+    let message = input.value;
+
+    if (!message) return;
+
+    let box = document.getElementById("assistantMessages");
+
+    box.innerHTML += `<div class="user-msg">🧑 ${message}</div>`;
+
+    fetch("/chatbot", {
+        method: "POST",
+        headers: {"Content-Type":"application/json"},
+        body: JSON.stringify({message: message})
+    })
+    .then(res => res.json())
+    .then(data => {
+
+        box.innerHTML += `<div class="bot-msg">🤖 ${data.reply}</div>`;
+
+        if (data.redirect) {
+            setTimeout(() => {
+                window.location.href = data.redirect;
+            }, 800);
+        }
+
+        box.scrollTop = box.scrollHeight;
+    });
+
+    input.value = "";
+}
+</script>
+
+</body>
+</html>

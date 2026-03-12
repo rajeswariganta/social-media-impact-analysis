@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Impact Visualization Center</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <style>
+        body {
+            background: radial-gradient(circle at top, #162544, #050b18);
+        }
+
+        .chart-card {
+            background: rgba(255,255,255,0.07);
+            backdrop-filter: blur(18px);
+            border-radius: 20px;
+            padding: 22px;
+            margin: 25px auto;
+            max-width: 850px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.65);
+        }
+
+        /* ✅ REDUCED SIZE */
+        .chart-box {
+            height: 240px;
+            max-width: 420px;
+            margin: auto;
+        }
+
+        canvas {
+            width: 100% !important;
+            height: 100% !important;
+        }
+
+        h3 {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .chart-value {
+            text-align: center;
+            margin-top: 8px;
+            font-size: 15px;
+            opacity: 0.85;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="page">
+
+<h1 class="title">Impact Visualization Center</h1>
+<p class="subtitle">Population-Level Behaviour Intelligence Analytics</p>
+
+<!-- ✅ HIGH IMPACT -->
+<div class="chart-card">
+    <h3>High Impact User Segmentation</h3>
+
+    <div class="chart-box">
+        <canvas id="highImpactChart"></canvas>
+    </div>
+
+    <div class="chart-value">
+        High Impact Users = <b>{{ impact_percent['High Impact'] }}%</b>
+    </div>
+</div>
+
+<!-- ✅ MODERATE IMPACT -->
+<div class="chart-card">
+    <h3>Moderate Impact Behaviour Distribution</h3>
+
+    <div class="chart-box">
+        <canvas id="moderateImpactChart"></canvas>
+    </div>
+
+    <div class="chart-value">
+        Moderate Impact Users = <b>{{ impact_percent['Moderate Impact'] }}%</b>
+    </div>
+</div>
+
+<!-- ✅ LOW IMPACT -->
+<div class="chart-card">
+    <h3>Low Impact Stability Pattern</h3>
+
+    <div class="chart-box">
+        <canvas id="lowImpactChart"></canvas>
+    </div>
+
+    <div class="chart-value">
+        Low Impact Users = <b>{{ impact_percent['Low Impact'] }}%</b>
+    </div>
+</div>
+
+<!-- ✅ COMBINED SCORES -->
+<div class="chart-card">
+    <h3>Average Behavioural Impact Scores</h3>
+
+    <div class="chart-box">
+        <canvas id="combinedChart"></canvas>
+    </div>
+
+    <div class="chart-value">
+        Overall Population Impact Score = <b>{{ summary['Overall'] | round(1) }}</b>
+    </div>
+</div>
+
+<a href="/"><button class="back-btn">Back</button></a>
+
+</div>
+
+<script>
+
+const impactPercent = {{ impact_percent | tojson }};
+const summary = {{ summary | tojson }};
+
+// ✅ High Impact (Best visual → Doughnut ✔)
+new Chart(document.getElementById('highImpactChart'), {
+    type: 'doughnut',
+    data: {
+        labels: ['High Impact','Remaining Users'],
+        datasets: [{
+            data: [
+                impactPercent['High Impact'],
+                100 - impactPercent['High Impact']
+            ]
+        }]
+    },
+    options: {
+        plugins: { legend: { position:'bottom' } }
+    }
+});
+
+// ✅ Moderate Impact (Pie ✔)
+new Chart(document.getElementById('moderateImpactChart'), {
+    type: 'pie',
+    data: {
+        labels: Object.keys(impactPercent),
+        datasets: [{
+            data: Object.values(impactPercent)
+        }]
+    }
+});
+
+// ✅ Low Impact (Polar Area ✔)
+new Chart(document.getElementById('lowImpactChart'), {
+    type: 'polarArea',
+    data: {
+        labels: Object.keys(impactPercent),
+        datasets: [{
+            data: Object.values(impactPercent)
+        }]
+    }
+});
+
+// ✅ Combined Scores (Bar ✔✔✔)
+new Chart(document.getElementById('combinedChart'), {
+    type: 'bar',
+    data: {
+        labels: ['Behavioural','Psychological','Emotional','Overall'],
+        datasets: [{
+            label: 'Average Score',
+            data: [
+                summary.Behavioural,
+                summary.Psychological,
+                summary.Emotional,
+                summary.Overall
+            ]
+        }]
+    },
+    options: {
+        scales: {
+            y: { beginAtZero:true, max:100 }
+        }
+    }
+});
+
+</script>
+
+</body>
+</html>

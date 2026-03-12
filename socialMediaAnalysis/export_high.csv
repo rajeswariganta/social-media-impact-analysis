@@ -1,0 +1,326 @@
+user_id,name,age,gender,screen_time,sleep_hours,physical_activity,platform_used,engagement_level,anxiety_level,social_comparison,validation_dependency,privacy_awareness,user_feelings,sentiment,behavioural_score,psychological_score,emotional_score,overall_score,created_at
+2,kahani,28,Female,5.0,6.0,20,Facebook,High,High,Yes,Yes,Yes,bad,Negative,90,105,70,88,2026-02-20 11:30:32
+3,Rahul,29,Male,6.0,5.0,15,Instagram,High,High,Yes,Yes,Yes,want to use more time,Neutral,100,85,45,76,2026-02-20 11:56:23
+6,User_8943,23,Female,6.2,7.0,54,YouTube,Low,Medium,Yes,Yes,Yes,Feels addictive sometimes.,Positive,86,111,61,76,2026-02-23 09:37:37
+7,User_4334,30,Male,6.8,5.7,109,Facebook,High,High,No,No,Yes,I feel stressed after scrolling.,Neutral,58,104,45,85,2026-02-23 09:37:37
+10,User_1592,29,Others,5.5,5.2,109,Snapchat,Medium,Medium,Yes,No,No,I enjoy using social media.,Positive,108,44,56,88,2026-02-23 09:37:37
+11,User_4091,42,Female,3.2,7.1,79,YouTube,Low,Low,Yes,No,No,I feel stressed after scrolling.,Positive,92,72,87,98,2026-02-23 09:37:37
+12,User_7715,24,Male,7.3,5.5,64,Snapchat,Low,Low,Yes,Yes,No,I enjoy using social media.,Positive,94,94,38,74,2026-02-23 09:37:37
+17,User_9297,32,Male,6.2,6.5,108,Instagram,Medium,Low,No,Yes,Yes,Mostly neutral experience.,Neutral,57,99,99,87,2026-02-23 09:37:37
+19,User_7347,41,Male,7.6,7.3,27,Instagram,Low,Low,Yes,No,No,Feels addictive sometimes.,Neutral,49,112,38,102,2026-02-23 09:37:37
+20,User_1095,40,Others,4.3,6.5,78,Snapchat,High,High,Yes,No,No,I enjoy using social media.,Positive,74,105,74,86,2026-02-23 09:37:37
+21,User_5451,34,Others,5.6,4.8,55,Snapchat,High,Medium,No,Yes,No,I enjoy using social media.,Neutral,108,85,96,109,2026-02-23 09:37:37
+24,User_1267,26,Female,7.3,7.0,6,YouTube,Low,High,No,No,Yes,I enjoy using social media.,Negative,71,117,64,77,2026-02-23 09:37:37
+25,User_3673,18,Female,3.4,5.6,13,Facebook,Medium,Medium,Yes,Yes,No,I enjoy using social media.,Neutral,67,72,87,102,2026-02-23 09:37:37
+27,User_6835,18,Female,7.0,5.6,91,Snapchat,High,Medium,Yes,No,Yes,Feels addictive sometimes.,Negative,57,97,87,105,2026-02-23 09:37:37
+32,User_8187,41,Others,3.3,8.6,11,Facebook,Medium,High,No,Yes,No,I feel stressed after scrolling.,Neutral,59,94,69,93,2026-02-23 09:37:37
+36,User_5408,29,Others,5.0,7.0,106,Facebook,Medium,Medium,No,No,No,Feels addictive sometimes.,Positive,98,112,33,75,2026-02-23 09:37:37
+38,User_7987,38,Female,3.1,5.0,67,Instagram,Medium,High,No,Yes,No,I feel stressed after scrolling.,Negative,52,55,59,72,2026-02-23 09:37:37
+39,User_2811,41,Female,4.7,8.4,50,YouTube,Low,High,No,No,Yes,Feels addictive sometimes.,Negative,56,52,34,100,2026-02-23 09:37:37
+40,User_1891,24,Others,9.8,8.7,92,Instagram,High,Medium,No,No,Yes,I feel anxious seeing others posts.,Neutral,81,86,36,90,2026-02-23 09:37:37
+41,User_4305,42,Male,9.0,5.8,24,Snapchat,Low,High,Yes,Yes,No,I feel stressed after scrolling.,Positive,64,94,54,90,2026-02-23 09:37:37
+43,User_5348,23,Others,6.6,5.0,30,Facebook,Medium,Low,Yes,No,No,I feel stressed after scrolling.,Negative,43,67,72,108,2026-02-23 09:37:37
+44,User_1109,32,Female,5.6,5.6,27,Instagram,Low,Medium,Yes,No,No,I feel stressed after scrolling.,Negative,108,96,70,96,2026-02-23 09:37:37
+45,User_3217,19,Others,8.0,4.9,81,Snapchat,Low,Medium,No,Yes,Yes,Feels addictive sometimes.,Negative,53,41,67,80,2026-02-23 09:37:37
+46,User_4245,24,Male,5.4,5.6,39,Facebook,Medium,Low,No,Yes,Yes,I enjoy using social media.,Neutral,53,64,97,99,2026-02-23 09:37:37
+49,User_2367,35,Female,3.0,7.8,53,Snapchat,Medium,High,No,Yes,Yes,I feel stressed after scrolling.,Positive,51,62,94,91,2026-02-23 09:37:37
+54,User_2961,25,Others,2.5,8.3,10,Snapchat,Low,Low,No,No,Yes,I enjoy using social media.,Neutral,78,49,98,71,2026-02-23 09:37:37
+57,User_5120,28,Others,3.7,8.7,2,YouTube,Medium,Medium,Yes,Yes,Yes,Feels addictive sometimes.,Neutral,96,75,86,85,2026-02-23 09:37:37
+59,User_8393,31,Male,6.0,8.0,64,YouTube,High,High,Yes,No,No,I feel stressed after scrolling.,Neutral,89,87,91,77,2026-02-23 09:37:37
+61,User_2742,27,Male,3.2,8.5,5,Facebook,Medium,Low,No,Yes,No,I feel stressed after scrolling.,Negative,85,60,52,96,2026-02-23 09:37:37
+64,User_9458,27,Male,7.5,8.4,38,Instagram,Low,Low,No,No,No,I feel anxious seeing others posts.,Neutral,96,45,96,73,2026-02-23 09:37:37
+65,User_7015,44,Others,3.6,6.4,100,Facebook,Low,Medium,No,Yes,Yes,Mostly neutral experience.,Neutral,103,62,78,79,2026-02-23 09:37:37
+66,User_9192,39,Male,8.7,6.3,88,YouTube,Medium,Medium,Yes,No,No,I feel anxious seeing others posts.,Negative,64,68,82,84,2026-02-23 09:37:37
+67,User_489,23,Male,4.4,8.1,21,YouTube,High,Low,Yes,No,Yes,I feel anxious seeing others posts.,Neutral,86,119,96,91,2026-02-23 09:37:37
+68,User_9030,23,Female,5.9,6.2,85,YouTube,Low,Low,No,Yes,Yes,Mostly neutral experience.,Negative,82,89,51,83,2026-02-23 09:37:37
+73,User_6760,39,Others,6.2,7.4,98,Instagram,High,Low,No,No,No,Feels addictive sometimes.,Positive,62,71,99,93,2026-02-23 09:37:37
+75,User_227,38,Others,8.1,5.8,60,YouTube,High,Low,Yes,Yes,No,I feel anxious seeing others posts.,Positive,87,98,70,87,2026-02-23 09:37:37
+80,User_6200,25,Others,4.6,9.0,1,Instagram,Low,Low,No,No,Yes,I feel stressed after scrolling.,Negative,77,70,52,70,2026-02-23 09:37:37
+82,User_7114,36,Female,8.7,4.2,76,Instagram,Medium,Medium,Yes,Yes,Yes,I enjoy using social media.,Neutral,108,85,94,101,2026-02-23 09:37:37
+84,User_7184,17,Male,2.6,6.9,80,Facebook,Low,High,Yes,Yes,No,Feels addictive sometimes.,Positive,64,50,70,72,2026-02-23 09:37:37
+85,User_7873,27,Others,6.6,6.9,21,Instagram,Low,High,No,Yes,Yes,I feel stressed after scrolling.,Positive,89,82,64,103,2026-02-23 09:37:37
+86,User_541,31,Female,2.7,8.0,84,Instagram,Medium,High,No,No,Yes,I enjoy using social media.,Positive,93,61,35,78,2026-02-23 09:37:37
+87,User_6671,32,Others,2.2,5.3,24,YouTube,Medium,Medium,No,Yes,Yes,I enjoy using social media.,Negative,73,115,49,80,2026-02-23 09:37:37
+88,User_1456,42,Male,3.7,6.3,82,Instagram,Low,Medium,No,No,Yes,I feel stressed after scrolling.,Positive,87,86,92,90,2026-02-23 09:37:37
+91,User_6862,30,Female,2.5,7.8,70,Facebook,Medium,Low,No,No,Yes,I feel anxious seeing others posts.,Positive,82,54,34,93,2026-02-23 09:37:37
+93,User_371,31,Female,6.5,8.5,99,YouTube,Medium,Low,Yes,Yes,Yes,I enjoy using social media.,Negative,53,63,93,80,2026-02-23 09:37:37
+95,User_9634,32,Others,3.2,8.2,87,Instagram,Medium,Low,No,Yes,No,Mostly neutral experience.,Positive,49,87,66,98,2026-02-23 09:37:37
+97,User_5178,19,Male,7.0,6.2,45,Facebook,Medium,Medium,No,Yes,No,I feel anxious seeing others posts.,Negative,100,56,60,74,2026-02-23 09:37:37
+98,User_3487,19,Others,4.2,4.5,87,YouTube,Medium,High,Yes,No,No,Mostly neutral experience.,Positive,94,82,50,102,2026-02-23 09:37:37
+100,User_9640,27,Male,9.5,8.9,6,YouTube,Medium,Medium,Yes,No,Yes,I feel stressed after scrolling.,Neutral,64,47,61,107,2026-02-23 09:37:37
+101,User_4825,30,Male,9.3,5.6,101,YouTube,High,Medium,No,Yes,No,Feels addictive sometimes.,Neutral,88,101,83,73,2026-02-23 09:37:37
+102,User_2959,42,Others,8.7,4.0,63,Facebook,Medium,High,Yes,Yes,Yes,Mostly neutral experience.,Neutral,71,91,93,76,2026-02-23 09:37:37
+103,User_938,38,Others,2.1,4.1,8,YouTube,Low,Low,Yes,No,No,Feels addictive sometimes.,Neutral,58,43,58,106,2026-02-23 09:37:37
+106,User_9828,41,Female,4.7,6.7,82,Snapchat,High,Low,Yes,No,Yes,Mostly neutral experience.,Neutral,85,96,71,95,2026-02-23 09:37:37
+109,User_4471,33,Others,8.5,8.3,105,Snapchat,Low,Low,Yes,Yes,Yes,I feel anxious seeing others posts.,Negative,77,57,62,88,2026-02-23 09:37:37
+110,User_1427,32,Female,7.4,8.7,82,Facebook,High,High,No,Yes,No,I enjoy using social media.,Negative,67,108,34,93,2026-02-23 09:37:37
+111,User_6930,18,Female,5.4,6.2,106,Instagram,Low,Low,No,Yes,Yes,I feel anxious seeing others posts.,Negative,107,88,40,101,2026-02-23 09:37:37
+114,User_500,26,Others,9.4,4.7,112,YouTube,Medium,High,No,No,No,I feel stressed after scrolling.,Positive,74,114,39,103,2026-02-23 09:37:37
+115,User_1766,18,Male,2.6,4.5,29,Snapchat,Low,Medium,No,No,Yes,Feels addictive sometimes.,Positive,67,63,48,71,2026-02-23 09:37:37
+120,User_4020,18,Male,3.6,4.5,103,Instagram,Medium,High,No,Yes,No,I feel anxious seeing others posts.,Negative,88,98,72,98,2026-02-23 09:37:37
+121,User_4263,32,Female,4.4,7.3,54,Instagram,High,High,No,No,No,I feel stressed after scrolling.,Neutral,74,102,61,100,2026-02-23 09:37:37
+122,User_286,30,Female,2.3,7.0,112,Snapchat,Medium,High,Yes,No,Yes,Mostly neutral experience.,Neutral,75,110,91,93,2026-02-23 09:37:37
+124,User_3718,21,Others,2.1,5.4,41,Snapchat,Medium,Medium,No,No,No,I enjoy using social media.,Neutral,41,51,76,102,2026-02-23 09:37:37
+125,User_5275,42,Male,4.3,6.0,22,Facebook,High,Medium,No,No,Yes,I feel stressed after scrolling.,Neutral,44,67,65,72,2026-02-23 09:37:37
+126,User_167,31,Others,3.7,7.6,110,YouTube,Medium,Medium,No,No,Yes,Feels addictive sometimes.,Positive,52,62,94,88,2026-02-23 09:37:37
+134,User_7750,26,Female,2.7,6.2,118,Facebook,Low,Medium,Yes,No,No,I enjoy using social media.,Negative,101,43,72,103,2026-02-23 09:37:37
+136,User_4850,30,Male,8.6,8.7,27,YouTube,High,Medium,Yes,No,No,Feels addictive sometimes.,Neutral,43,42,31,109,2026-02-23 09:37:37
+137,User_9256,34,Female,3.4,7.0,58,Facebook,High,Medium,No,Yes,No,Feels addictive sometimes.,Negative,106,71,39,74,2026-02-23 09:37:37
+138,User_2093,28,Others,2.9,6.2,99,Snapchat,High,Medium,Yes,Yes,Yes,Mostly neutral experience.,Negative,95,79,35,105,2026-02-23 09:37:37
+140,User_2990,33,Male,9.7,5.6,83,Facebook,Medium,Medium,No,No,No,Mostly neutral experience.,Negative,85,67,81,85,2026-02-23 09:37:37
+142,User_8642,38,Female,4.6,7.1,18,Snapchat,High,High,Yes,Yes,No,Feels addictive sometimes.,Neutral,66,86,82,109,2026-02-23 09:37:37
+143,User_7189,33,Others,9.6,8.4,65,Instagram,High,Low,Yes,Yes,Yes,I feel stressed after scrolling.,Positive,52,114,37,93,2026-02-23 09:37:37
+144,User_5753,30,Others,9.9,4.9,115,YouTube,Medium,Low,Yes,No,No,Mostly neutral experience.,Negative,84,54,31,77,2026-02-23 09:37:37
+145,User_7761,20,Female,2.6,8.1,105,Snapchat,Low,Medium,No,Yes,No,I enjoy using social media.,Neutral,55,51,34,102,2026-02-23 09:37:37
+146,User_2733,35,Female,8.8,6.5,116,YouTube,High,High,Yes,Yes,Yes,Feels addictive sometimes.,Neutral,51,116,51,83,2026-02-23 09:37:37
+147,User_2973,31,Others,9.9,4.6,76,Snapchat,Low,High,Yes,No,No,I feel anxious seeing others posts.,Negative,81,81,87,76,2026-02-23 09:37:37
+149,User_7034,18,Female,4.2,8.0,18,YouTube,Medium,High,Yes,Yes,No,I feel anxious seeing others posts.,Negative,63,68,83,90,2026-02-23 09:37:37
+150,User_4259,42,Male,5.6,6.7,43,Instagram,High,Medium,No,Yes,Yes,I feel stressed after scrolling.,Positive,78,47,88,100,2026-02-23 09:37:37
+151,User_8796,38,Male,8.0,4.6,36,Instagram,Low,Medium,No,Yes,No,I feel anxious seeing others posts.,Positive,57,89,54,101,2026-02-23 09:37:37
+152,User_3673,20,Others,6.2,5.0,49,YouTube,High,Medium,Yes,Yes,No,Mostly neutral experience.,Positive,61,100,89,106,2026-02-23 09:37:37
+153,User_2488,26,Male,5.6,8.7,34,Facebook,Medium,Low,No,No,Yes,I enjoy using social media.,Neutral,57,92,67,90,2026-02-23 09:37:37
+154,User_426,15,Others,6.9,5.3,55,Facebook,Low,High,No,No,No,I feel anxious seeing others posts.,Negative,42,117,78,79,2026-02-23 09:37:37
+155,User_8587,30,Male,7.7,5.9,86,Facebook,Medium,Medium,No,No,Yes,I feel stressed after scrolling.,Neutral,80,85,37,98,2026-02-23 09:37:37
+156,User_8907,42,Others,9.2,7.6,110,YouTube,Low,Medium,No,Yes,No,I enjoy using social media.,Negative,61,76,56,73,2026-02-23 09:37:37
+157,User_4065,30,Female,3.1,7.5,6,Instagram,High,Low,No,Yes,Yes,I feel anxious seeing others posts.,Positive,68,116,67,96,2026-02-23 09:37:37
+160,User_994,24,Male,6.8,4.3,55,Instagram,Medium,Medium,Yes,Yes,Yes,I feel anxious seeing others posts.,Neutral,72,67,51,73,2026-02-23 09:37:37
+162,User_6660,24,Female,2.6,6.7,52,Facebook,High,High,Yes,No,Yes,Feels addictive sometimes.,Positive,81,88,49,75,2026-02-23 09:37:37
+163,User_8909,39,Female,8.4,7.2,93,Snapchat,Medium,High,No,Yes,No,Feels addictive sometimes.,Neutral,46,88,81,99,2026-02-23 09:37:37
+169,User_460,20,Others,6.6,5.8,11,YouTube,High,Medium,Yes,Yes,Yes,I feel stressed after scrolling.,Neutral,56,81,92,103,2026-02-23 09:37:37
+171,User_717,17,Male,2.9,7.5,24,Snapchat,High,High,Yes,No,No,Feels addictive sometimes.,Neutral,47,106,91,99,2026-02-23 09:37:37
+172,User_6686,38,Others,9.3,4.3,61,YouTube,Medium,Low,Yes,No,Yes,I enjoy using social media.,Positive,53,78,89,94,2026-02-23 09:37:37
+173,User_4135,35,Male,2.2,6.3,26,Facebook,High,High,No,Yes,Yes,I feel anxious seeing others posts.,Positive,90,64,52,88,2026-02-23 09:37:37
+174,User_5725,37,Others,7.6,6.7,71,YouTube,Low,Low,No,No,Yes,Feels addictive sometimes.,Neutral,48,64,40,97,2026-02-23 09:37:37
+175,User_7105,16,Male,6.5,6.0,32,Instagram,Low,High,Yes,No,No,I enjoy using social media.,Neutral,60,112,75,73,2026-02-23 09:37:37
+176,User_6133,31,Others,6.4,5.4,90,Snapchat,Low,Medium,No,Yes,No,Mostly neutral experience.,Negative,64,50,71,78,2026-02-23 09:37:37
+179,User_3026,44,Others,9.9,9.0,118,Snapchat,High,Low,No,No,No,I feel stressed after scrolling.,Negative,106,113,81,103,2026-02-23 09:37:37
+181,User_4083,16,Male,2.0,8.7,77,YouTube,Low,Medium,No,Yes,Yes,I feel stressed after scrolling.,Neutral,51,95,95,81,2026-02-23 09:37:37
+182,User_2927,33,Male,8.5,7.5,4,Instagram,Medium,Medium,No,Yes,No,I feel anxious seeing others posts.,Negative,96,109,93,107,2026-02-23 09:37:37
+184,User_5736,39,Male,2.5,6.2,116,Facebook,High,High,No,Yes,No,I feel stressed after scrolling.,Negative,41,116,79,84,2026-02-23 09:37:37
+187,User_2905,26,Male,2.9,5.9,70,Snapchat,Low,Medium,No,Yes,Yes,I enjoy using social media.,Negative,63,93,51,75,2026-02-23 09:37:37
+191,User_1525,29,Others,5.3,4.6,48,Facebook,High,High,No,Yes,No,I feel stressed after scrolling.,Positive,82,80,78,106,2026-02-23 09:37:37
+192,User_7153,36,Female,7.7,6.3,24,Facebook,Medium,Medium,Yes,Yes,Yes,Mostly neutral experience.,Neutral,98,66,39,86,2026-02-23 09:37:37
+195,User_3123,24,Female,9.8,4.8,99,Facebook,High,Medium,Yes,No,Yes,I feel stressed after scrolling.,Negative,49,42,80,72,2026-02-23 09:37:37
+196,User_3608,23,Female,3.3,6.9,46,Instagram,High,Medium,No,No,No,I enjoy using social media.,Neutral,70,69,70,93,2026-02-23 09:37:37
+200,User_5346,28,Female,8.3,4.4,1,Snapchat,Low,High,Yes,Yes,Yes,Mostly neutral experience.,Neutral,73,108,87,76,2026-02-23 09:37:37
+202,User_8011,19,Female,6.5,6.9,21,Instagram,Medium,Medium,No,Yes,Yes,I feel stressed after scrolling.,Negative,69,108,30,70,2026-02-23 09:37:37
+204,User_1453,24,Male,9.1,8.5,103,Facebook,Medium,Medium,No,No,No,Feels addictive sometimes.,Positive,51,98,40,76,2026-02-23 09:37:37
+205,User_3043,41,Female,7.2,8.3,47,YouTube,High,Medium,No,Yes,No,I feel anxious seeing others posts.,Negative,97,113,40,106,2026-02-23 09:37:37
+206,User_3594,42,Female,8.6,6.8,36,Snapchat,Medium,Medium,Yes,Yes,No,I enjoy using social media.,Neutral,55,94,81,84,2026-02-23 09:37:37
+207,User_554,24,Female,2.3,4.0,110,Facebook,Low,High,Yes,No,Yes,Feels addictive sometimes.,Neutral,79,77,72,84,2026-02-23 09:37:37
+210,User_5526,38,Male,8.3,5.4,3,YouTube,Medium,Medium,No,No,Yes,Mostly neutral experience.,Positive,58,57,49,92,2026-02-23 09:37:37
+211,User_151,37,Others,5.4,8.6,33,Facebook,Medium,Low,Yes,Yes,No,I enjoy using social media.,Negative,75,92,84,103,2026-02-23 09:37:37
+212,User_2307,27,Female,6.8,8.4,73,YouTube,Low,High,Yes,No,No,I feel anxious seeing others posts.,Negative,75,106,76,94,2026-02-23 09:37:37
+213,User_30,33,Male,8.0,5.7,60,YouTube,High,Low,Yes,No,Yes,I feel anxious seeing others posts.,Neutral,82,57,47,77,2026-02-23 09:37:37
+214,User_1306,43,Male,6.9,5.1,34,Snapchat,High,Medium,Yes,Yes,Yes,I feel anxious seeing others posts.,Neutral,68,103,84,70,2026-02-23 09:37:37
+216,User_3838,25,Female,3.3,8.2,91,YouTube,Low,Medium,Yes,Yes,Yes,I feel anxious seeing others posts.,Positive,107,77,59,88,2026-02-23 09:37:37
+217,User_3088,26,Male,3.1,6.5,6,Snapchat,High,Low,Yes,No,No,Mostly neutral experience.,Neutral,84,91,50,74,2026-02-23 09:37:37
+218,User_7577,21,Others,4.9,6.1,117,Facebook,Medium,High,Yes,Yes,Yes,Mostly neutral experience.,Neutral,100,79,87,85,2026-02-23 09:37:37
+219,User_9120,30,Others,8.4,6.0,65,Facebook,Low,Low,No,No,Yes,Feels addictive sometimes.,Neutral,85,53,92,103,2026-02-23 09:37:37
+220,User_9181,40,Female,8.6,7.5,3,Instagram,Low,High,No,Yes,No,Feels addictive sometimes.,Positive,51,58,76,82,2026-02-23 09:37:37
+221,User_1908,16,Female,2.4,5.6,60,Facebook,Low,Medium,No,No,Yes,Mostly neutral experience.,Negative,103,87,48,75,2026-02-23 09:37:37
+222,User_8891,40,Female,2.0,6.5,60,Instagram,Medium,High,Yes,No,No,Mostly neutral experience.,Negative,72,89,80,90,2026-02-23 09:37:37
+223,User_5155,26,Male,5.0,8.8,88,Snapchat,Medium,High,Yes,Yes,No,I feel stressed after scrolling.,Positive,87,53,86,75,2026-02-23 09:37:37
+225,User_4539,22,Others,5.4,7.2,107,Facebook,Low,Low,Yes,No,Yes,I feel stressed after scrolling.,Positive,83,72,41,81,2026-02-23 09:37:37
+226,User_5786,16,Female,4.0,8.0,36,Instagram,Medium,Low,Yes,Yes,No,Feels addictive sometimes.,Positive,77,78,87,84,2026-02-23 09:37:37
+227,User_8109,17,Male,8.0,7.6,44,Facebook,Medium,High,Yes,No,No,I feel stressed after scrolling.,Negative,52,82,37,106,2026-02-23 09:37:37
+228,User_4612,28,Others,7.1,8.2,35,Snapchat,High,Medium,No,No,No,I feel stressed after scrolling.,Positive,74,65,37,78,2026-02-23 09:37:37
+231,User_9278,32,Male,6.7,7.8,3,Snapchat,Low,High,Yes,No,No,I feel stressed after scrolling.,Neutral,102,83,33,79,2026-02-23 09:37:37
+232,User_8061,23,Others,8.6,5.7,32,YouTube,High,Medium,No,Yes,Yes,Mostly neutral experience.,Negative,72,101,60,98,2026-02-23 09:37:37
+234,User_1001,19,Female,8.8,8.4,100,Facebook,Low,Medium,Yes,No,Yes,I feel anxious seeing others posts.,Negative,60,58,46,73,2026-02-23 09:37:37
+235,User_8339,34,Others,6.9,8.7,106,Facebook,Medium,High,No,Yes,No,I feel stressed after scrolling.,Negative,77,96,95,76,2026-02-23 09:37:37
+236,User_9335,15,Male,6.3,7.5,112,Facebook,High,Low,No,Yes,No,Feels addictive sometimes.,Neutral,66,89,95,99,2026-02-23 09:37:37
+237,User_4671,37,Female,8.4,7.6,30,Instagram,Medium,High,No,No,No,I feel stressed after scrolling.,Positive,77,87,53,101,2026-02-23 09:37:37
+238,User_4355,30,Male,9.9,9.0,0,Instagram,Low,Medium,No,Yes,No,I feel anxious seeing others posts.,Positive,76,85,51,97,2026-02-23 09:37:37
+243,User_4841,16,Others,6.3,6.6,112,Instagram,High,Low,Yes,No,No,I feel stressed after scrolling.,Negative,54,51,34,104,2026-02-23 09:37:37
+244,User_4287,25,Female,6.4,4.8,14,Instagram,Medium,Low,Yes,No,No,Feels addictive sometimes.,Neutral,43,70,82,83,2026-02-23 09:37:37
+245,User_9385,38,Male,9.1,5.6,109,Facebook,Medium,Low,No,No,Yes,I feel stressed after scrolling.,Positive,83,68,95,80,2026-02-23 09:37:37
+254,User_653,32,Others,2.2,8.2,12,Instagram,High,High,No,No,Yes,I feel stressed after scrolling.,Negative,102,73,60,104,2026-02-23 09:37:37
+255,User_3407,42,Female,9.4,4.1,44,Snapchat,High,Medium,No,No,No,Feels addictive sometimes.,Positive,100,104,62,103,2026-02-23 09:37:37
+256,User_1613,17,Others,2.7,8.2,114,Instagram,Medium,Low,Yes,No,Yes,I feel anxious seeing others posts.,Negative,77,60,78,86,2026-02-23 09:37:37
+260,User_6239,17,Female,6.6,4.9,17,Instagram,Medium,Low,No,No,No,I feel anxious seeing others posts.,Positive,88,50,71,78,2026-02-23 09:37:37
+261,User_1207,40,Others,2.0,5.4,41,Snapchat,Medium,Low,No,No,Yes,Feels addictive sometimes.,Positive,40,45,53,70,2026-02-23 09:37:37
+264,User_6619,29,Female,8.0,6.2,114,YouTube,Medium,Medium,Yes,Yes,No,I feel anxious seeing others posts.,Neutral,46,113,53,101,2026-02-23 09:37:37
+265,User_4674,34,Others,6.4,4.2,60,YouTube,High,Low,No,No,No,I feel stressed after scrolling.,Neutral,84,61,62,71,2026-02-23 09:37:37
+266,User_252,35,Female,7.5,5.8,94,Snapchat,High,High,No,Yes,No,I feel stressed after scrolling.,Negative,62,88,34,74,2026-02-23 09:37:37
+269,User_3915,34,Male,5.2,8.1,104,Snapchat,High,High,Yes,Yes,No,I feel anxious seeing others posts.,Neutral,67,105,92,109,2026-02-23 09:37:37
+270,User_3015,30,Others,3.2,6.5,3,Facebook,Low,Low,No,Yes,No,Feels addictive sometimes.,Negative,92,93,39,86,2026-02-23 09:37:37
+271,User_49,43,Others,3.4,6.0,63,YouTube,Medium,Medium,No,Yes,Yes,Feels addictive sometimes.,Neutral,67,92,37,79,2026-02-23 09:37:37
+272,User_6526,29,Female,6.1,6.1,64,YouTube,Medium,High,No,No,No,Feels addictive sometimes.,Negative,95,59,89,74,2026-02-23 09:37:37
+273,User_536,36,Female,7.5,5.7,79,YouTube,Medium,Low,Yes,No,Yes,I enjoy using social media.,Positive,40,57,38,103,2026-02-23 09:37:37
+275,User_2526,44,Male,7.7,5.0,100,Facebook,Medium,Medium,Yes,Yes,Yes,I feel stressed after scrolling.,Neutral,63,42,41,90,2026-02-23 09:37:37
+276,User_1978,37,Male,8.7,6.6,8,Snapchat,High,Medium,No,Yes,No,I feel stressed after scrolling.,Neutral,69,43,94,70,2026-02-23 09:37:37
+278,User_3277,28,Male,3.7,4.5,103,Instagram,Medium,Medium,No,Yes,No,I feel stressed after scrolling.,Negative,103,67,30,107,2026-02-23 09:37:37
+282,User_8247,40,Others,4.1,4.2,48,Snapchat,Low,Medium,Yes,Yes,No,I feel stressed after scrolling.,Positive,99,110,89,78,2026-02-23 09:37:37
+283,User_3997,22,Others,4.2,6.0,19,Facebook,Medium,Low,Yes,Yes,Yes,Feels addictive sometimes.,Neutral,107,87,35,80,2026-02-23 09:37:37
+284,User_7678,16,Others,4.7,4.1,9,YouTube,Medium,Medium,No,Yes,No,I feel anxious seeing others posts.,Positive,72,49,43,83,2026-02-23 09:37:37
+286,User_4460,43,Female,6.2,5.0,44,YouTube,Low,Medium,Yes,No,No,I feel anxious seeing others posts.,Positive,82,63,78,78,2026-02-23 09:37:37
+288,User_5199,31,Male,3.4,6.0,54,Instagram,Low,High,No,No,No,I feel anxious seeing others posts.,Neutral,76,101,47,104,2026-02-23 09:37:37
+290,User_7314,29,Male,4.8,5.5,53,YouTube,Low,Medium,Yes,Yes,Yes,Feels addictive sometimes.,Negative,57,103,46,92,2026-02-23 09:37:37
+293,User_7042,28,Male,5.6,7.7,41,Facebook,Medium,Low,No,No,No,Mostly neutral experience.,Negative,74,87,63,83,2026-02-23 09:37:37
+295,User_5705,44,Male,4.9,9.0,108,Facebook,High,High,Yes,No,No,I enjoy using social media.,Neutral,97,119,64,73,2026-02-23 09:37:37
+296,User_1024,43,Female,5.8,8.7,39,Snapchat,High,Medium,Yes,No,No,I enjoy using social media.,Positive,84,91,50,74,2026-02-23 09:37:37
+297,User_7868,25,Female,7.6,6.4,39,Instagram,High,High,No,Yes,Yes,Mostly neutral experience.,Positive,85,100,87,99,2026-02-23 09:37:37
+299,User_6283,29,Female,5.9,7.4,108,YouTube,High,Low,No,Yes,Yes,I feel anxious seeing others posts.,Positive,94,78,35,104,2026-02-23 09:37:37
+300,User_3999,21,Others,9.3,8.1,42,YouTube,Medium,Low,Yes,Yes,No,Mostly neutral experience.,Positive,88,77,46,93,2026-02-23 09:37:37
+302,User_3063,27,Male,6.8,6.5,78,Snapchat,Low,High,No,No,No,I feel anxious seeing others posts.,Negative,46,54,74,80,2026-02-23 09:37:37
+308,User_6696,23,Female,5.0,6.6,58,Snapchat,High,High,No,Yes,Yes,I feel stressed after scrolling.,Neutral,49,89,79,83,2026-02-23 09:37:37
+309,User_1509,38,Female,4.0,7.4,76,Instagram,High,High,Yes,Yes,Yes,Feels addictive sometimes.,Negative,52,63,97,105,2026-02-23 09:37:37
+311,User_1556,25,Male,5.0,4.1,115,Facebook,High,Low,No,No,No,I feel stressed after scrolling.,Negative,98,89,68,104,2026-02-23 09:37:37
+313,User_3010,41,Female,3.1,4.1,76,Instagram,High,Medium,Yes,No,No,Feels addictive sometimes.,Negative,98,106,74,84,2026-02-23 09:37:37
+316,User_9388,39,Male,8.8,6.4,104,Snapchat,High,Medium,No,Yes,Yes,I feel anxious seeing others posts.,Neutral,43,77,45,88,2026-02-23 09:37:37
+317,User_8949,24,Others,8.5,4.9,50,Facebook,High,High,Yes,No,Yes,I feel anxious seeing others posts.,Positive,102,41,58,109,2026-02-23 09:37:37
+318,User_7253,34,Male,7.3,8.7,89,Snapchat,Low,High,No,No,Yes,I feel anxious seeing others posts.,Positive,88,95,57,101,2026-02-23 09:37:37
+322,User_6707,42,Female,8.8,7.7,11,YouTube,Low,Medium,Yes,Yes,No,I feel stressed after scrolling.,Neutral,68,76,31,93,2026-02-23 09:37:37
+518,Research_User_380293,24,Male,6.5,4.3,62,Facebook,High,High,Yes,No,Yes,"Sometimes enjoyable, sometimes stressful.",Neutral,54,100,39,83,2026-02-23 09:40:11
+521,Research_User_728194,26,Female,4.6,5.3,42,Instagram,Low,High,Yes,Yes,Yes,"Sometimes enjoyable, sometimes stressful.",Positive,105,81,44,78,2026-02-23 09:40:11
+523,Research_User_758358,47,Male,8.6,4.9,51,Snapchat,Medium,High,No,Yes,No,Mostly used for entertainment.,Neutral,43,84,77,89,2026-02-23 09:40:11
+525,Research_User_822109,47,Male,6.3,6.9,29,YouTube,High,Low,No,Yes,Yes,I feel anxious after long usage.,Positive,99,102,70,80,2026-02-23 09:40:11
+526,Research_User_238070,50,Female,6.0,4.1,62,Snapchat,Medium,Medium,Yes,No,No,I feel anxious after long usage.,Negative,50,86,64,94,2026-02-23 09:40:11
+527,Research_User_305566,46,Female,5.7,6.3,100,YouTube,Low,Low,No,Yes,No,Social media helps me stay connected.,Neutral,71,80,58,75,2026-02-23 09:40:11
+529,Research_User_618088,42,Male,9.2,6.2,49,Snapchat,Medium,High,No,Yes,No,Mostly used for entertainment.,Neutral,36,47,92,108,2026-02-23 09:40:11
+531,Research_User_934029,44,Male,8.0,4.2,102,Facebook,High,High,No,No,Yes,I feel distracted most of the time.,Negative,107,59,94,85,2026-02-23 09:40:11
+532,Research_User_542863,33,Male,6.6,8.1,47,Facebook,High,High,No,No,No,Mostly used for entertainment.,Positive,60,47,26,73,2026-02-23 09:40:11
+534,Research_User_625718,37,Female,2.1,8.6,62,Instagram,High,Medium,No,No,No,Social media helps me stay connected.,Negative,86,101,29,107,2026-02-23 09:40:11
+536,Research_User_409352,37,Others,2.5,6.1,90,Instagram,Medium,Low,No,Yes,Yes,Social media helps me stay connected.,Negative,62,90,51,91,2026-02-23 09:40:11
+541,Research_User_215376,29,Female,4.3,4.0,21,Snapchat,Medium,High,Yes,No,Yes,I feel anxious after long usage.,Neutral,45,38,28,111,2026-02-23 09:40:11
+542,Research_User_696671,31,Male,6.9,6.7,86,YouTube,High,Low,No,No,No,Feels like a habit now.,Negative,67,73,39,73,2026-02-23 09:40:11
+543,Research_User_102651,32,Male,3.0,7.7,32,Instagram,Low,Low,Yes,Yes,No,Mostly used for entertainment.,Neutral,111,112,76,91,2026-02-23 09:40:11
+544,Research_User_572845,32,Others,5.2,7.7,52,Instagram,Medium,High,Yes,Yes,Yes,"Sometimes enjoyable, sometimes stressful.",Positive,49,35,83,89,2026-02-23 09:40:11
+545,Research_User_254228,42,Male,9.5,8.9,16,Facebook,High,High,Yes,No,No,Feels like a habit now.,Neutral,40,90,37,100,2026-02-23 09:40:11
+547,Research_User_544645,22,Female,9.6,5.0,22,YouTube,High,Low,No,Yes,Yes,Social media helps me stay connected.,Negative,114,62,85,110,2026-02-23 09:40:11
+550,Research_User_911543,24,Female,7.0,7.6,77,YouTube,Low,Low,Yes,Yes,No,I feel anxious after long usage.,Positive,82,110,74,83,2026-02-23 09:40:11
+553,Research_User_705503,20,Others,9.5,7.4,62,Snapchat,Medium,High,Yes,No,Yes,Social media helps me stay connected.,Neutral,63,51,35,113,2026-02-23 09:40:11
+554,Research_User_535413,32,Others,4.1,6.3,62,YouTube,Medium,Medium,Yes,No,No,Mostly used for entertainment.,Neutral,62,86,31,77,2026-02-23 09:40:11
+555,Research_User_571355,49,Male,2.6,8.0,80,YouTube,Medium,Low,Yes,Yes,No,Feels like a habit now.,Positive,106,31,55,112,2026-02-23 09:40:11
+557,Research_User_747344,18,Male,9.7,4.5,67,Snapchat,Low,High,Yes,No,No,I feel distracted most of the time.,Positive,41,103,89,101,2026-02-23 09:40:11
+558,Research_User_669014,38,Male,5.2,5.2,7,YouTube,High,High,No,Yes,Yes,Feels like a habit now.,Positive,112,71,57,93,2026-02-23 09:40:11
+560,Research_User_370330,50,Male,3.9,4.3,67,Snapchat,High,High,No,Yes,Yes,Social media helps me stay connected.,Neutral,104,73,86,84,2026-02-23 09:40:11
+563,Research_User_388307,36,Male,4.1,5.6,80,Snapchat,High,High,No,Yes,No,Mostly used for entertainment.,Neutral,97,81,64,108,2026-02-23 09:40:11
+565,Research_User_592569,34,Male,5.8,5.7,29,Instagram,Medium,Low,Yes,No,Yes,Feels like a habit now.,Positive,108,85,48,88,2026-02-23 09:40:11
+566,Research_User_587363,38,Female,7.7,4.0,95,Facebook,High,Medium,No,Yes,Yes,Feels like a habit now.,Negative,41,69,98,79,2026-02-23 09:40:11
+568,Research_User_373988,21,Others,8.9,7.4,91,YouTube,High,Low,Yes,Yes,No,I feel anxious after long usage.,Negative,91,112,60,84,2026-02-23 09:40:11
+569,Research_User_770658,44,Others,8.1,5.5,24,Instagram,High,High,Yes,Yes,Yes,"Sometimes enjoyable, sometimes stressful.",Neutral,96,91,36,87,2026-02-23 09:40:11
+570,Research_User_939445,38,Female,2.3,4.1,102,Snapchat,Low,Low,No,No,Yes,Feels like a habit now.,Neutral,97,110,34,110,2026-02-23 09:40:11
+572,Research_User_665613,18,Female,9.9,7.1,18,Snapchat,High,High,No,Yes,Yes,Mostly used for entertainment.,Neutral,84,54,61,85,2026-02-23 09:40:11
+574,Research_User_189593,35,Female,9.1,8.4,77,Instagram,High,Low,No,Yes,No,I feel distracted most of the time.,Positive,99,78,48,109,2026-02-23 09:40:11
+576,Research_User_776297,28,Female,5.2,6.6,45,YouTube,Low,Low,Yes,Yes,Yes,Feels like a habit now.,Positive,102,52,77,91,2026-02-23 09:40:11
+577,Research_User_596388,36,Male,5.5,6.4,18,Instagram,Medium,Low,Yes,No,Yes,Social media helps me stay connected.,Negative,53,117,37,108,2026-02-23 09:40:11
+578,Research_User_208486,44,Others,4.6,5.6,70,YouTube,Medium,Low,No,Yes,No,I feel distracted most of the time.,Negative,113,116,90,70,2026-02-23 09:40:11
+580,Research_User_376846,33,Female,5.6,6.3,104,Facebook,High,Medium,Yes,Yes,Yes,Mostly used for entertainment.,Negative,55,48,42,78,2026-02-23 09:40:11
+582,Research_User_875737,32,Others,5.4,8.0,78,YouTube,Low,Medium,Yes,No,No,Social media helps me stay connected.,Neutral,58,113,80,111,2026-02-23 09:40:11
+584,Research_User_426251,33,Female,4.7,7.1,14,Facebook,High,High,No,No,No,Mostly used for entertainment.,Negative,113,73,61,112,2026-02-23 09:40:11
+589,Research_User_756464,23,Others,9.5,8.6,85,YouTube,High,High,No,Yes,No,I feel anxious after long usage.,Neutral,57,94,80,74,2026-02-23 09:40:11
+592,Research_User_234887,36,Female,6.0,4.7,26,Facebook,High,Medium,Yes,Yes,Yes,Feels like a habit now.,Negative,58,112,78,98,2026-02-23 09:40:11
+595,Research_User_512487,22,Female,2.0,6.5,57,Instagram,High,Medium,No,No,Yes,I feel distracted most of the time.,Negative,74,30,65,91,2026-02-23 09:40:11
+596,Research_User_955049,36,Male,9.1,4.0,43,Snapchat,Medium,Low,Yes,Yes,Yes,"Sometimes enjoyable, sometimes stressful.",Neutral,85,67,42,105,2026-02-23 09:40:11
+599,Research_User_732802,43,Others,7.2,8.2,31,Snapchat,Low,High,Yes,Yes,No,"Sometimes enjoyable, sometimes stressful.",Positive,55,113,90,80,2026-02-23 09:40:11
+603,Research_User_609625,26,Others,4.3,8.5,72,Facebook,Low,Medium,Yes,No,Yes,Social media helps me stay connected.,Positive,83,30,39,110,2026-02-23 09:40:11
+604,Research_User_234156,47,Male,8.7,8.2,76,Instagram,Low,High,No,No,No,Mostly used for entertainment.,Negative,35,79,79,114,2026-02-23 09:40:11
+605,Research_User_828888,17,Others,2.4,7.5,42,Snapchat,High,Medium,No,Yes,Yes,I feel distracted most of the time.,Positive,44,118,67,104,2026-02-23 09:40:11
+606,Research_User_717157,43,Others,3.8,5.8,16,Facebook,Low,Medium,Yes,No,Yes,Social media helps me stay connected.,Positive,85,91,63,72,2026-02-23 09:40:11
+607,Research_User_957379,25,Female,8.1,5.4,10,YouTube,Low,Medium,Yes,Yes,Yes,I feel distracted most of the time.,Positive,102,105,75,103,2026-02-23 09:40:11
+608,Research_User_366883,47,Female,2.5,7.5,32,YouTube,High,Medium,No,Yes,No,I feel distracted most of the time.,Negative,108,59,93,76,2026-02-23 09:40:11
+609,Research_User_104665,29,Others,5.9,7.3,85,Instagram,High,High,Yes,Yes,No,"Sometimes enjoyable, sometimes stressful.",Negative,112,100,25,87,2026-02-23 09:40:11
+612,Research_User_142491,19,Female,6.8,8.3,58,Instagram,High,Low,Yes,No,No,Feels like a habit now.,Neutral,41,45,70,73,2026-02-23 09:40:11
+613,Research_User_794440,26,Male,3.6,5.5,97,Facebook,High,Low,Yes,No,No,I feel distracted most of the time.,Positive,99,101,68,71,2026-02-23 09:40:11
+614,Research_User_750817,21,Female,4.8,4.4,35,YouTube,High,Medium,No,No,Yes,I feel distracted most of the time.,Neutral,61,57,63,86,2026-02-23 09:40:11
+615,Research_User_802063,47,Male,4.1,7.7,98,YouTube,Low,Low,Yes,Yes,No,Mostly used for entertainment.,Neutral,36,47,93,114,2026-02-23 09:40:11
+617,Research_User_610502,43,Male,9.9,4.6,69,Snapchat,Medium,Medium,No,No,No,I feel distracted most of the time.,Positive,59,30,35,88,2026-02-23 09:40:11
+618,Research_User_110990,50,Others,7.7,7.7,63,Facebook,High,High,No,No,Yes,Feels like a habit now.,Neutral,61,107,47,109,2026-02-23 09:40:11
+619,Research_User_772060,48,Female,6.0,4.5,5,Facebook,High,Low,No,No,No,Feels like a habit now.,Neutral,97,64,66,81,2026-02-23 09:40:11
+621,Research_User_639331,48,Others,6.4,4.7,11,Snapchat,Low,Medium,No,No,Yes,Social media helps me stay connected.,Neutral,107,97,28,114,2026-02-23 09:40:11
+623,Research_User_322962,19,Others,5.2,7.8,69,Snapchat,Medium,Medium,Yes,No,Yes,Social media helps me stay connected.,Neutral,80,108,72,75,2026-02-23 09:40:11
+625,Research_User_848765,30,Female,6.5,4.8,13,Snapchat,Medium,High,No,Yes,Yes,Mostly used for entertainment.,Negative,104,99,42,104,2026-02-23 09:40:11
+626,Research_User_724787,44,Male,7.8,6.6,47,Facebook,Medium,High,No,No,Yes,"Sometimes enjoyable, sometimes stressful.",Negative,87,102,28,102,2026-02-23 09:40:11
+627,Research_User_176366,46,Male,3.0,4.8,44,Facebook,Medium,Medium,Yes,No,No,Mostly used for entertainment.,Neutral,93,78,60,96,2026-02-23 09:40:11
+629,Research_User_670118,17,Female,6.6,8.2,51,Snapchat,Medium,High,No,No,No,"Sometimes enjoyable, sometimes stressful.",Neutral,55,90,68,105,2026-02-23 09:40:11
+630,Research_User_713746,42,Others,5.5,8.7,43,Instagram,Medium,High,No,No,No,Mostly used for entertainment.,Neutral,89,37,55,93,2026-02-23 09:40:11
+631,Research_User_599889,34,Others,2.8,7.5,24,Snapchat,High,Medium,No,Yes,Yes,Feels like a habit now.,Neutral,86,94,71,109,2026-02-23 09:40:11
+633,Research_User_340274,42,Others,6.1,7.5,98,Facebook,Low,High,Yes,Yes,Yes,Mostly used for entertainment.,Neutral,101,99,51,71,2026-02-23 09:40:11
+634,Research_User_409378,25,Male,8.1,8.4,13,Snapchat,Medium,High,No,No,No,Feels like a habit now.,Negative,106,55,77,84,2026-02-23 09:40:11
+635,Research_User_225172,42,Female,6.8,8.5,72,Facebook,Medium,High,Yes,Yes,Yes,Social media helps me stay connected.,Negative,41,100,74,114,2026-02-23 09:40:11
+636,Research_User_963978,44,Male,8.3,5.0,63,YouTube,High,Medium,Yes,Yes,Yes,Feels like a habit now.,Positive,104,41,27,98,2026-02-23 09:40:11
+637,Research_User_908628,18,Others,4.8,7.1,5,Instagram,High,High,No,No,Yes,"Sometimes enjoyable, sometimes stressful.",Negative,92,40,55,86,2026-02-23 09:40:11
+638,Research_User_195261,35,Female,4.9,7.1,104,Instagram,Medium,High,Yes,No,No,I feel anxious after long usage.,Negative,47,108,91,99,2026-02-23 09:40:11
+639,Research_User_503675,43,Female,4.5,8.9,98,Snapchat,High,High,Yes,Yes,No,Feels like a habit now.,Neutral,86,114,80,106,2026-02-23 09:40:11
+642,Research_User_363892,19,Female,8.3,4.4,13,Instagram,Medium,High,Yes,No,Yes,I feel distracted most of the time.,Neutral,93,40,54,84,2026-02-23 09:40:11
+648,Research_User_953428,24,Female,5.2,7.5,34,YouTube,Low,Low,No,No,No,I feel anxious after long usage.,Positive,77,85,61,77,2026-02-23 09:40:11
+649,Research_User_414205,18,Male,4.0,5.9,23,Snapchat,Low,Low,No,No,No,"Sometimes enjoyable, sometimes stressful.",Positive,48,109,94,111,2026-02-23 09:40:11
+652,Research_User_490693,42,Female,5.5,6.8,49,Facebook,Medium,Medium,Yes,Yes,No,Mostly used for entertainment.,Negative,43,69,88,111,2026-02-23 09:40:11
+653,Research_User_322270,28,Male,2.3,4.6,52,Instagram,Medium,Low,No,Yes,Yes,"Sometimes enjoyable, sometimes stressful.",Negative,96,117,68,112,2026-02-23 09:40:11
+655,Research_User_376108,34,Female,8.1,8.1,84,Facebook,Low,High,Yes,No,Yes,Mostly used for entertainment.,Positive,51,91,83,103,2026-02-23 09:40:11
+656,Research_User_997885,29,Others,5.3,5.7,48,Instagram,Medium,Medium,Yes,No,Yes,I feel anxious after long usage.,Negative,54,52,63,101,2026-02-23 09:40:11
+657,Research_User_685093,41,Others,4.9,7.4,35,YouTube,Medium,High,Yes,No,No,I feel anxious after long usage.,Neutral,99,74,29,100,2026-02-23 09:40:11
+659,Research_User_428956,41,Female,4.5,4.3,41,Facebook,Low,High,Yes,No,Yes,I feel anxious after long usage.,Positive,71,44,58,94,2026-02-23 09:40:11
+660,Research_User_510648,50,Female,2.7,6.9,71,Facebook,High,Medium,No,Yes,No,Feels like a habit now.,Neutral,38,84,91,85,2026-02-23 09:40:11
+662,Research_User_564357,26,Others,6.6,5.2,47,YouTube,High,Low,Yes,No,Yes,"Sometimes enjoyable, sometimes stressful.",Negative,75,64,53,93,2026-02-23 09:40:11
+663,Research_User_653007,44,Male,8.8,6.3,80,YouTube,High,Low,Yes,No,Yes,"Sometimes enjoyable, sometimes stressful.",Neutral,102,60,38,102,2026-02-23 09:40:11
+664,Research_User_789903,25,Others,3.6,9.0,44,Snapchat,High,Low,No,Yes,Yes,Feels like a habit now.,Neutral,77,56,92,79,2026-02-23 09:40:11
+665,Research_User_323394,32,Female,8.2,8.8,50,YouTube,High,Low,Yes,Yes,Yes,I feel distracted most of the time.,Positive,92,97,71,99,2026-02-23 09:40:11
+669,Research_User_992556,40,Female,6.0,8.6,14,Facebook,Medium,High,No,Yes,Yes,Mostly used for entertainment.,Positive,61,101,25,82,2026-02-23 09:40:11
+674,Research_User_619916,40,Others,5.5,4.6,28,Snapchat,Medium,Low,No,Yes,Yes,Mostly used for entertainment.,Neutral,61,85,30,73,2026-02-23 09:40:11
+677,Research_User_694681,24,Male,3.9,7.1,45,Instagram,Medium,Low,No,Yes,No,Social media helps me stay connected.,Neutral,81,101,42,96,2026-02-23 09:40:11
+678,Research_User_270739,37,Female,7.4,8.2,26,Facebook,Low,Medium,No,Yes,No,Social media helps me stay connected.,Positive,84,71,56,91,2026-02-23 09:40:11
+679,Research_User_434857,39,Male,5.6,5.8,47,Instagram,Low,High,No,No,No,Feels like a habit now.,Positive,51,62,37,95,2026-02-23 09:40:11
+682,Research_User_379221,27,Others,7.1,4.0,16,Facebook,Medium,High,Yes,No,No,I feel distracted most of the time.,Negative,64,55,47,83,2026-02-23 09:40:11
+684,Research_User_107023,46,Male,8.1,4.0,77,Facebook,High,High,Yes,Yes,No,Social media helps me stay connected.,Positive,61,106,45,96,2026-02-23 09:40:11
+690,Research_User_583150,26,Others,6.3,4.2,64,Snapchat,Medium,High,Yes,Yes,No,Mostly used for entertainment.,Negative,37,83,88,71,2026-02-23 09:40:11
+695,Research_User_730674,17,Male,5.4,7.8,63,Facebook,Medium,High,Yes,No,Yes,Mostly used for entertainment.,Positive,49,31,65,85,2026-02-23 09:40:11
+696,Research_User_697714,28,Others,8.3,7.0,73,Facebook,High,Low,No,Yes,No,Feels like a habit now.,Neutral,101,87,78,86,2026-02-23 09:40:11
+698,Research_User_243175,49,Male,4.9,4.4,37,YouTube,High,Medium,Yes,Yes,Yes,Mostly used for entertainment.,Negative,93,53,34,98,2026-02-23 09:40:11
+699,Research_User_703156,48,Female,5.5,5.3,5,Instagram,Low,High,Yes,Yes,No,Social media helps me stay connected.,Positive,79,95,99,98,2026-02-23 09:40:11
+705,Research_User_284317,33,Others,3.6,4.8,23,YouTube,High,Low,No,Yes,Yes,Feels like a habit now.,Neutral,81,64,38,93,2026-02-23 09:40:11
+706,Research_User_268781,40,Others,6.7,4.6,93,Instagram,Medium,Low,No,Yes,Yes,I feel anxious after long usage.,Neutral,54,69,58,107,2026-02-23 09:40:11
+707,Research_User_289038,27,Male,2.6,5.6,43,Snapchat,High,High,No,Yes,No,I feel distracted most of the time.,Positive,47,64,56,111,2026-02-23 09:40:11
+708,Research_User_593030,45,Female,6.3,8.1,57,Instagram,Low,Medium,No,No,Yes,I feel distracted most of the time.,Negative,93,36,37,81,2026-02-23 09:40:11
+709,Research_User_571469,44,Female,9.8,6.1,22,Facebook,Medium,High,No,Yes,Yes,I feel anxious after long usage.,Positive,84,115,93,91,2026-02-23 09:40:11
+710,Research_User_895553,24,Female,2.3,6.5,49,Facebook,Low,High,No,No,Yes,Feels like a habit now.,Positive,36,95,67,87,2026-02-23 09:40:11
+712,Research_User_549740,21,Male,8.6,5.8,33,YouTube,Low,Low,Yes,No,Yes,Social media helps me stay connected.,Neutral,43,34,97,84,2026-02-23 09:40:11
+714,Research_User_279842,49,Male,4.7,8.6,63,Instagram,Low,High,No,No,No,Social media helps me stay connected.,Positive,98,105,85,75,2026-02-23 09:40:11
+718,Research_User_634189,32,Female,3.7,6.6,96,Instagram,Medium,Low,No,Yes,Yes,Social media helps me stay connected.,Neutral,40,61,67,93,2026-02-23 09:40:11
+719,Research_User_148664,16,Others,8.2,8.8,54,Facebook,Medium,Low,Yes,Yes,Yes,Mostly used for entertainment.,Negative,54,85,50,103,2026-02-23 09:40:11
+722,Research_User_212616,24,Others,5.5,7.5,19,Facebook,High,High,Yes,No,Yes,I feel distracted most of the time.,Neutral,113,63,94,73,2026-02-23 09:40:11
+723,Research_User_785052,25,Male,8.3,6.8,44,YouTube,Medium,Low,No,Yes,No,I feel anxious after long usage.,Negative,48,79,42,74,2026-02-23 09:40:11
+724,Research_User_911803,49,Male,4.7,6.9,94,Facebook,Low,High,No,No,Yes,Mostly used for entertainment.,Neutral,76,36,86,103,2026-02-23 09:40:11
+726,Research_User_677776,18,Female,9.5,5.9,13,YouTube,Low,High,Yes,Yes,No,I feel anxious after long usage.,Positive,77,73,88,95,2026-02-23 09:40:11
+728,Research_User_200366,19,Male,4.5,5.1,17,Snapchat,Medium,High,No,Yes,No,Feels like a habit now.,Negative,43,42,55,79,2026-02-23 09:40:11
+730,Research_User_222575,16,Others,4.9,7.9,87,Snapchat,Medium,High,Yes,Yes,No,Social media helps me stay connected.,Neutral,82,62,25,114,2026-02-23 09:40:11
+737,Research_User_485178,31,Others,4.5,7.9,104,Facebook,Low,High,Yes,Yes,Yes,I feel distracted most of the time.,Negative,41,80,65,114,2026-02-23 09:40:11
+739,Research_User_419064,27,Female,9.5,8.6,82,Instagram,Low,High,No,No,Yes,"Sometimes enjoyable, sometimes stressful.",Neutral,86,46,25,73,2026-02-23 09:40:11
+740,Research_User_547965,49,Female,8.4,8.9,53,YouTube,High,Medium,Yes,No,No,Social media helps me stay connected.,Neutral,62,32,35,84,2026-02-23 09:40:11
+744,Research_User_175595,17,Others,6.6,4.2,52,YouTube,High,Medium,Yes,Yes,No,Mostly used for entertainment.,Positive,38,118,82,102,2026-02-23 09:40:11
+746,Research_User_240324,25,Others,7.3,7.1,13,Facebook,Medium,Low,No,No,No,I feel anxious after long usage.,Positive,64,50,27,70,2026-02-23 09:40:11
+748,Research_User_442788,38,Male,5.6,4.2,91,Instagram,Medium,Low,Yes,No,Yes,Feels like a habit now.,Negative,39,109,43,77,2026-02-23 09:40:11
+749,Research_User_165858,40,Male,2.2,6.2,23,Facebook,Low,High,No,Yes,Yes,I feel distracted most of the time.,Negative,87,85,34,94,2026-02-23 09:40:11
+750,Research_User_485681,46,Male,7.5,5.2,18,Snapchat,Medium,Medium,Yes,No,No,Social media helps me stay connected.,Negative,63,94,65,78,2026-02-23 09:40:11
+752,Research_User_375880,43,Male,7.2,5.3,35,Snapchat,High,Low,Yes,Yes,Yes,I feel anxious after long usage.,Positive,57,61,94,76,2026-02-23 09:40:11
+753,Research_User_975259,23,Male,4.2,8.1,33,Snapchat,High,High,Yes,No,No,I feel distracted most of the time.,Neutral,49,89,81,95,2026-02-23 09:40:11
+754,Research_User_652563,42,Others,4.0,6.7,98,Instagram,Medium,Medium,Yes,No,Yes,Feels like a habit now.,Positive,80,34,67,84,2026-02-23 09:40:11
+755,Research_User_581129,42,Male,4.8,6.1,104,Facebook,High,Medium,Yes,Yes,No,Mostly used for entertainment.,Negative,80,117,38,110,2026-02-23 09:40:11
+756,Research_User_312024,27,Others,6.1,8.4,90,Facebook,Medium,Low,Yes,No,Yes,Mostly used for entertainment.,Negative,50,106,75,99,2026-02-23 09:40:11
+757,Research_User_131482,41,Female,7.8,8.3,16,Snapchat,Medium,Low,No,Yes,No,Mostly used for entertainment.,Neutral,88,36,54,93,2026-02-23 09:40:11
+758,Research_User_585397,32,Others,2.6,5.6,43,Snapchat,Medium,High,Yes,No,Yes,"Sometimes enjoyable, sometimes stressful.",Positive,113,47,30,92,2026-02-23 09:40:11
+760,Research_User_476266,40,Male,9.0,8.0,39,YouTube,High,Medium,No,No,No,Feels like a habit now.,Neutral,83,41,83,74,2026-02-23 09:40:11
+763,Research_User_372907,41,Others,7.7,5.1,104,YouTube,Medium,Low,Yes,Yes,No,Feels like a habit now.,Positive,52,71,74,107,2026-02-23 09:40:11
+764,Research_User_619808,21,Male,8.3,7.9,56,Instagram,High,High,No,Yes,No,"Sometimes enjoyable, sometimes stressful.",Positive,37,74,54,71,2026-02-23 09:40:11
+765,Research_User_307302,40,Others,10.0,6.6,65,YouTube,Medium,Medium,Yes,No,Yes,I feel distracted most of the time.,Positive,95,102,83,70,2026-02-23 09:40:11
+773,Research_User_931220,32,Female,7.1,5.8,95,YouTube,Medium,Low,No,No,Yes,"Sometimes enjoyable, sometimes stressful.",Negative,64,39,57,101,2026-02-23 09:40:11
+774,Research_User_924889,18,Female,6.2,8.9,40,Snapchat,Low,Low,No,No,No,Social media helps me stay connected.,Negative,76,57,98,114,2026-02-23 09:40:11
+775,Research_User_140653,24,Male,4.8,7.7,72,Instagram,High,High,No,No,No,Social media helps me stay connected.,Neutral,42,113,50,109,2026-02-23 09:40:11
+777,Research_User_515462,30,Others,4.8,6.9,85,YouTube,Low,Low,No,Yes,Yes,Social media helps me stay connected.,Positive,38,65,86,110,2026-02-23 09:40:11
+780,Research_User_901467,49,Male,9.0,8.7,9,YouTube,High,Low,Yes,Yes,Yes,"Sometimes enjoyable, sometimes stressful.",Positive,53,54,75,79,2026-02-23 09:40:11
+787,Research_User_914016,49,Male,5.2,8.3,14,Snapchat,Low,Low,No,No,Yes,I feel distracted most of the time.,Neutral,45,69,84,87,2026-02-23 09:40:11
+788,Research_User_981904,46,Female,6.7,7.0,25,YouTube,High,High,No,No,No,Social media helps me stay connected.,Positive,43,55,33,89,2026-02-23 09:40:11
+792,Research_User_511495,25,Others,2.1,4.8,79,YouTube,Low,Medium,Yes,Yes,Yes,Mostly used for entertainment.,Negative,74,41,39,77,2026-02-23 09:40:11
+793,Research_User_298318,30,Female,2.3,8.0,91,Snapchat,Low,High,Yes,Yes,Yes,"Sometimes enjoyable, sometimes stressful.",Neutral,113,36,57,111,2026-02-23 09:40:11
+794,Research_User_529501,33,Male,3.0,5.0,72,Snapchat,High,High,Yes,No,Yes,"Sometimes enjoyable, sometimes stressful.",Neutral,53,46,42,83,2026-02-23 09:40:11
+796,Research_User_492559,26,Male,3.4,5.2,66,YouTube,Low,High,No,Yes,No,I feel anxious after long usage.,Neutral,98,77,43,88,2026-02-23 09:40:11
+797,Research_User_724562,29,Others,4.8,4.1,14,YouTube,Medium,High,Yes,No,Yes,I feel anxious after long usage.,Neutral,51,54,82,114,2026-02-23 09:40:11
+798,Research_User_717027,31,Male,5.8,8.5,13,Facebook,Low,Low,Yes,Yes,Yes,Social media helps me stay connected.,Negative,52,58,92,75,2026-02-23 09:40:11
+803,Research_User_389304,41,Female,2.9,6.9,64,Instagram,Medium,Low,No,Yes,Yes,I feel anxious after long usage.,Neutral,36,78,74,85,2026-02-23 09:40:11
+807,Research_User_594533,39,Others,7.8,6.0,81,Facebook,High,Medium,No,Yes,Yes,I feel distracted most of the time.,Negative,60,45,91,106,2026-02-23 09:40:11
+808,Research_User_884768,38,Female,3.3,8.9,42,Snapchat,Medium,Low,No,No,No,Feels like a habit now.,Positive,106,116,33,90,2026-02-23 09:40:11
+809,Research_User_274994,45,Female,6.7,4.3,60,Facebook,Medium,High,Yes,Yes,Yes,I feel anxious after long usage.,Negative,46,60,47,71,2026-02-23 09:40:11
+811,Research_User_350164,19,Others,2.6,5.8,58,Facebook,Medium,Medium,No,No,No,Feels like a habit now.,Neutral,86,101,28,102,2026-02-23 09:40:11
+814,Research_User_725139,26,Female,5.2,7.0,88,YouTube,Low,High,Yes,Yes,Yes,Mostly used for entertainment.,Positive,111,74,70,79,2026-02-23 09:40:11

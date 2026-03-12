@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Assessment</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<!-- ✅ FLOATING BACKGROUND EFFECTS -->
+<div class="bg-blobs">
+    <div class="blob blob1"></div>
+    <div class="blob blob2"></div>
+    <div class="blob blob3"></div>
+</div>
+
+<div class="page fade-in">
+
+    <div class="form-wrapper">
+
+        <div class="form-header">
+            <div class="form-icon">📱</div>
+
+            <h1 class="title">
+                Your Social Media Usage Details
+            </h1>
+
+            <p class="subtitle">
+                Answer a few questions to analyze your digital behaviour patterns
+            </p>
+        </div>
+
+        <div class="form-container glass-pop">
+
+            <form action="/submit" method="post">
+
+                <input type="text" name="name" placeholder="Full Name" required>
+                <input type="email" name="email" placeholder="Email Address" required>
+                <input type="number" name="age" placeholder="Age" required>
+
+                <select name="gender" required>
+                    <option value="">Gender</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Others</option>
+                </select>
+
+                <input type="number" step="0.1" name="screen_time" placeholder="Screen Time (hrs/day)" required>
+                <input type="number" step="0.1" name="sleep_hours" placeholder="Sleep Hours" required>
+                <input type="number" name="physical_activity" placeholder="Physical Activity (mins/day)" required>
+
+                <select name="platform_used" required>
+                    <option value="">Platform Used</option>
+                    <option>Instagram</option>
+                    <option>YouTube</option>
+                    <option>Facebook</option>
+                    <option>Snapchat</option>
+                    <option>Others</option>
+                </select>
+
+                <select name="engagement_level" required>
+                    <option value="">Engagement Level</option>
+                    <option>Low</option>
+                    <option>Medium</option>
+                    <option>High</option>
+                </select>
+
+                <select name="anxiety_level" required>
+                    <option value="">Anxiety Level</option>
+                    <option>Low</option>
+                    <option>Medium</option>
+                    <option>High</option>
+                </select>
+
+                <select name="social_comparison" required>
+                    <option value="">Social Comparison</option>
+                    <option>No</option>
+                    <option>Yes</option>
+                </select>
+
+                <select name="validation_dependency" required>
+                    <option value="">Do likes/comments affect your mood?</option>
+                    <option>No</option>
+                    <option>Yes</option>
+                </select>
+
+                <select name="privacy_awareness" required>
+                    <option value="">Privacy Awareness</option>
+                    <option>No</option>
+                    <option>Yes</option>
+                </select>
+
+                <textarea name="user_feelings" placeholder="How do you feel after using social media?" required></textarea>
+
+                <button type="submit" class="premium-btn">
+                    Generate Impact Report
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

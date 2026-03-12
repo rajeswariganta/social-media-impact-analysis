@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Impact Intelligence</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="page">
+
+    <h1 class="title">Impact Intelligence System</h1>
+    <p class="subtitle">Behavioural • Psychological • Emotional • Threat Analytics</p>
+
+    <div class="table-container">
+        <table>
+            <tr>
+                <th>User ID</th>
+                <th>Name</th>
+                <th>Behavioural</th>
+                <th>Psychological</th>
+                <th>Emotional</th>
+                <th>Overall</th>
+                <th>Threat Classification</th>
+
+                <!-- ✅ NEW COLUMN -->
+                <th>Impact Level</th>
+            </tr>
+
+            {% for row in rows %}
+            <tr>
+                <td>{{ row.user_id }}</td>
+                <td>{{ row.name }}</td>
+                <td>{{ row.behavioural }}</td>
+                <td>{{ row.psychological }}</td>
+                <td>{{ row.emotional }}</td>
+                <td>{{ row.overall }}</td>
+                <td>{{ row.threat }}</td>
+
+                <!-- ✅ UI-ONLY CLASSIFICATION -->
+                <td>
+    {% set overall_score = row.overall|string %}
+
+    {% if '(' in overall_score %}
+        {% set overall_score = overall_score.split('(')[0] %}
+    {% endif %}
+
+    {% set overall_score = overall_score|int %}
+
+    {% if overall_score >= 75 %}
+        High Impact
+    {% elif overall_score >= 45 %}
+        Moderate Impact
+    {% else %}
+        Low Impact
+    {% endif %}
+</td>
+            </tr>
+            {% endfor %}
+        </table>
+    </div>
+
+    <a href="/"><button class="back-btn">Back to Dashboard</button></a>
+
+</div>
+
+</body>
+</html>

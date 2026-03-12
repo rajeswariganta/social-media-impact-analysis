@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dataset Viewer</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="bg-system">
+    <div class="bg-gradient"></div>
+    <div class="bg-grid"></div>
+    <div class="bg-glow glow1"></div>
+    <div class="bg-glow glow2"></div>
+</div>
+
+<div class="page fade-in">
+
+    <h1 class="title">Data Viewer</h1>
+
+    <div class="filter-bar">
+
+        <a href="/data"><button>All Data</button></a>
+
+        <a href="/filtered-data?type=high"><button>High Impact</button></a>
+        <a href="/filtered-data?type=medium"><button>Medium Impact</button></a>
+        <a href="/filtered-data?type=low"><button>Low Impact</button></a>
+
+        <a href="/filtered-data?type=behavioural"><button>Behavioural Risk</button></a>
+        <a href="/filtered-data?type=psychological"><button>Psychological Risk</button></a>
+        <a href="/filtered-data?type=emotional"><button>Emotional Risk</button></a>
+
+        <a href="/export?type={{ request.args.get('type') }}">
+            <button class="download-btn">Download CSV</button>
+        </a>
+
+    </div>
+
+    <div class="table-container glass-card">
+
+        <table>
+            <tr>
+                <th>Record No.</th>
+                {% for col in columns %}
+                <th>{{ col }}</th>
+                {% endfor %}
+            </tr>
+
+            {% for row in rows %}
+            <tr>
+
+                <td>{{ loop.index }}</td>
+
+                {% for item in row %}
+                <td>{{ item }}</td>
+                {% endfor %}
+
+            </tr>
+            {% endfor %}
+        </table>
+
+    </div>
+
+    <a href="/"><button class="premium-btn">Back</button></a>
+
+</div>
+
+</body>
+</html>

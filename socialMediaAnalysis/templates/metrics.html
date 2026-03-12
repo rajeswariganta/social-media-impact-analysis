@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ML Performance Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <style>
+        body {
+            background: radial-gradient(circle at top, #162544, #050b18);
+        }
+
+        .chart-card {
+            background: rgba(255,255,255,0.07);
+            backdrop-filter: blur(18px);
+            border-radius: 20px;
+            padding: 22px;
+            margin: 25px auto;
+            max-width: 850px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.65);
+        }
+
+        /* ✅ REDUCED SIZE */
+        .chart-box {
+            height: 240px;
+            max-width: 420px;
+            margin: auto;
+        }
+
+        canvas {
+            width: 100% !important;
+            height: 100% !important;
+        }
+
+        h3 {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .metric-value {
+            text-align: center;
+            font-size: 15px;
+            margin-top: 6px;
+            opacity: 0.85;
+        }
+
+        table {
+            width: 100%;
+            max-width: 600px;
+            margin: auto;
+            border-collapse: separate;
+            border-spacing: 6px;
+        }
+
+        th {
+            background: rgba(255,255,255,0.15);
+            padding: 8px;
+            border-radius: 6px;
+        }
+
+        td {
+            padding: 10px;
+            border-radius: 8px;
+            font-weight: bold;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+<div class="page">
+
+<h1 class="title">Machine Learning Performance Intelligence</h1>
+<p class="subtitle">
+Random Forest Evaluation • Predictive Accuracy • Classification Reliability
+</p>
+
+<!-- ✅ METRIC COMPARISON -->
+<div class="chart-card">
+    <h3>Model Reliability Metrics (Percentage Scale)</h3>
+
+    <div class="chart-box">
+        <canvas id="metricChart"></canvas>
+    </div>
+
+    <div class="metric-value">
+        Accuracy: {{ accuracy*100 }}% |
+        Precision: {{ precision*100 }}% |
+        Recall: {{ recall*100 }}% |
+        F1 Score: {{ f1*100 }}%
+    </div>
+</div>
+
+<!-- ✅ ACCURACY GAUGE -->
+<div class="chart-card">
+    <h3>Overall Prediction Accuracy</h3>
+
+    <div class="chart-box">
+        <canvas id="accuracyGauge"></canvas>
+    </div>
+
+    <div class="metric-value">
+        Model Accuracy = <b>{{ accuracy*100 }}%</b>
+    </div>
+</div>
+
+<!-- ✅ ROC CURVE -->
+<div class="chart-card">
+    <h3>ROC Curve – Classification Strength</h3>
+
+    <div class="chart-box">
+        <canvas id="rocChart"></canvas>
+    </div>
+
+    <div class="metric-value">
+        AUC Score = {{ roc_data.auc }}
+    </div>
+</div>
+
+<!-- ✅ FEATURE IMPORTANCE -->
+<div class="chart-card">
+    <h3>Feature Importance – Behaviour Drivers</h3>
+
+    <div class="chart-box">
+        <canvas id="importanceChart"></canvas>
+    </div>
+</div>
+
+<!-- ✅ CONFUSION MATRIX -->
+<div class="chart-card">
+    <h3>Confusion Matrix – Prediction Quality</h3>
+
+    <table>
+        <tr>
+            <th></th>
+            <th>Pred Low</th>
+            <th>Pred Moderate</th>
+            <th>Pred High</th>
+        </tr>
+
+        {% for row in matrix %}
+        <tr>
+            <th>
+                {% if loop.index==1 %}Actual Low{% endif %}
+                {% if loop.index==2 %}Actual Moderate{% endif %}
+                {% if loop.index==3 %}Actual High{% endif %}
+            </th>
+
+            {% for val in row %}
+            <td class="heat">{{ val }}</td>
+            {% endfor %}
+        </tr>
+        {% endfor %}
+    </table>
+
+    <div class="metric-value">
+        True Predictions → Diagonal Cells ✔ <br>
+        Misclassifications → Off-Diagonal Cells
+    </div>
+</div>
+
+<a href="/"><button class="back-btn">Back</button></a>
+
+</div>
+
+<script>
+
+const metrics = {{ metric_percent | tojson }};
+const roc = {{ roc_data | tojson }};
+const importance = {{ feature_importance | tojson }};
+
+// ✅ Metric Comparison (Best chart ✔)
+new Chart(document.getElementById('metricChart'), {
+    type: 'bar',
+    data: {
+        labels: Object.keys(metrics),
+        datasets: [{
+            label: 'Performance (%)',
+            data: Object.values(metrics)
+        }]
+    },
+    options: {
+        plugins: { legend: { display:false } },
+        scales: { y: { beginAtZero:true, max:100 } }
+    }
+});
+
+// ✅ Accuracy Gauge (Compact ✔)
+new Chart(document.getElementById('accuracyGauge'), {
+    type: 'doughnut',
+    data: {
+        datasets: [{
+            data: [metrics.Accuracy, 100 - metrics.Accuracy]
+        }]
+    },
+    options: {
+        rotation: -90,
+        circumference: 180,
+        cutout: '65%',
+        plugins: { legend:{ display:false } }
+    }
+});
+
+// ✅ ROC Curve ✔
+new Chart(document.getElementById('rocChart'), {
+    type: 'line',
+    data: {
+        labels: roc.fpr,
+        datasets: [{
+            label: 'ROC Curve',
+            data: roc.tpr,
+            fill:false,
+            tension:0.3
+        }]
+    }
+});
+
+// ✅ Feature Importance ✔
+new Chart(document.getElementById('importanceChart'), {
+    type: 'bar',
+    data: {
+        labels: importance.labels,
+        datasets: [{
+            label: 'Importance Score',
+            data: importance.values
+        }]
+    }
+});
+
+// ✅ Heatmap Coloring ✔
+const cells = document.querySelectorAll(".heat");
+let values = Array.from(cells).map(c => parseInt(c.innerText));
+let max = Math.max(...values);
+
+cells.forEach(cell => {
+    let value = parseInt(cell.innerText);
+    let intensity = value / max;
+    cell.style.background = `rgba(0, 229, 255, ${intensity})`;
+});
+
+</script>
+
+</body>
+</html>

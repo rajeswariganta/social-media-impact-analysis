@@ -1,0 +1,5 @@
+user_id,name,age,gender,screen_time,sleep_hours,physical_activity,platform_used,engagement_level,anxiety_level,social_comparison,validation_dependency,privacy_awareness,user_feelings,sentiment,behavioural_score,psychological_score,emotional_score,overall_score,created_at
+1,sasi,20,Female,3.0,7.0,15,YouTube,Medium,Low,No,No,Yes,nothing,Neutral,50,25,25,33,2026-02-20 11:09:53
+2,kahani,28,Female,5.0,6.0,20,Facebook,High,High,Yes,Yes,Yes,bad,Negative,90,105,70,88,2026-02-20 11:30:32
+3,Rahul,29,Male,6.0,5.0,15,Instagram,High,High,Yes,Yes,Yes,want to use more time,Neutral,100,85,45,76,2026-02-20 11:56:23
+4,srilakshmi,42,Female,3.0,6.0,60,YouTube,Low,Low,No,No,Yes,not bad,Negative,40,45,50,45,2026-02-20 20:38:14
