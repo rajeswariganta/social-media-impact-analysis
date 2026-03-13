@@ -1,7 +1,15 @@
 flask
+gunicorn
 pandas
 numpy
 scikit-learn
-gunicorn
 matplotlib
 seaborn
+jinja2
+werkzeug
+itsdangerous
+click
+blinker
+joblib
+scipy
+threadpoolctl
